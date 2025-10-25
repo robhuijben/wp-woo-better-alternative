@@ -1,0 +1,44 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: WP Woo Better Alternative 0.1.0\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: wp-woo-better-alternative\n"
+
+#: wp-woo-better-alternative.php:37
+msgid "WP Woo Better Alternative requires WooCommerce to be active."
+msgstr "WP Woo Better Alternative nécessite que WooCommerce soit actif."
+
+#: wp-woo-better-alternative.php:50
+msgid "WP Woo Better Alternative requires Advanced Custom Fields (ACF) to be active."
+msgstr "WP Woo Better Alternative nécessite qu'Advanced Custom Fields (ACF) soit actif."
+
+#: includes/class-wpwba-plugin.php:34
+msgid "Better Alternative"
+msgstr "Meilleure alternative"
+
+#: includes/class-wpwba-plugin.php:38
+msgid "Better alternative product"
+msgstr "Produit alternatif"
+
+#: includes/class-wpwba-plugin.php:48
+msgid "Convincing text"
+msgstr "Texte convaincant"
+
+#: includes/class-wpwba-plugin.php:52
+msgid "Short sentence explaining why the alternative is a better choice."
+msgstr "Phrase courte expliquant pourquoi l'alternative est un meilleur choix."
+
+#: includes/class-wpwba-plugin.php:56
+msgid "E.g. Faster processor and longer battery life."
+msgstr "Ex. : processeur plus rapide et autonomie accrue."
+
+#: templates/block-better-alternative.php:19
+msgid "Better alternative"
+msgstr "Meilleure alternative"
+
+#: templates/block-better-alternative.php:47
+msgid "View product"
+msgstr "Voir le produit"
